@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RedLink | Smart Blood Donation Platform</title>
+  <link rel="stylesheet" href="frontend.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1 class="logo">🩸 RedLink</h1>
+    <div class="nav-buttons">
+      <button onclick="openLogin()">Login</button>
+      <button class="signup" onclick="openSignup()">Sign Up</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Connecting Lives Through Blood</h2>
+
+    <!-- Auto Slider -->
+    <div class="slider">
+      <div class="slides">
+        <div class="slide">
+          <h3>Real-Time Blood Availability</h3>
+          <h5>Check live blood stock levels across all blood groups and make informed decisions instantly</h5>
+        </div>
+        <div class="slide">
+          <h3>Find Blood Banks Instantly</h3>
+          <h5>Locate the nearest blood banks and hospitals in real-time with our intelligent mapping system</h5>
+        </div>
+        <div class="slide">
+          <h3>AI-Powered Predictions</h3>
+          <h3>Advanced AI algorithms predict blood shortages and optimize distribution before emergencies arise</h3>
+        </div>
+        <div class="slide">
+          <h3>Emergency Prioritization</h3>
+          <h5>Critical cases get instant attention with smart matching to eligible donors nearby</h5>
+        </div>
+        <div class="slide">
+          <h3>Schedule Your Donation</h3>
+          <h5>Book convenient donation slots and be part of a life-saving community</h5>
+        </div>
+      </div>
+    </div>
+
+    <button class="cta">Become a Donor ❤️</button>
+  </section>
+
+  <!-- Why RedLink -->
+  <section class="features">
+    <h2>Why RedLink?</h2>
+    <div class="feature-box">
+      <div>⚡ Fast Emergency Response</div>
+      <div>🏥 Hospitals & Blood Banks Connected</div>
+      <div>🧠 AI-Powered Insights</div>
+      <div>🌍 Saves Lives Efficiently</div>
+    </div>
+  </section>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span onclick="closeLogin()" class="close">&times;</span>
+      <h2>Login</h2>
+      <input type="email" placeholder="Email" >
+      <input type="password" placeholder="Password">
+      <button>Login</button>
+    </div>
+  </div>
+
+  <!-- Signup Modal -->
+  <div id="signupModal" class="modal">
+    <div class="modal-content">
+      <span onclick="closeSignup()" class="close">&times;</span>
+      <h2>Sign Up</h2>
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button>Create Account</button>
+    </div>
+  </div>
+
+  <script src="frontend.js"></script>
+</body>
+</html>
